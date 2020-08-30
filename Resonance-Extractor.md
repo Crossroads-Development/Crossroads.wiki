@@ -5,7 +5,7 @@ Format (anything preceded by // is a comment that should not be in a real JSON):
     {
         "type": "crossroads:beam_extract",
         "active": <boolean> //Optional, defaults to true. If false, disables this recipe
-        "input": {
+        "input": {//This can be an ingredient (like with vanilla recipes, will any restriction) instead of a single input
             //One of the following
             "item": <string item ID> //The item input
             "tag": <string tag ID> //The tag input

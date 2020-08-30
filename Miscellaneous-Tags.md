@@ -46,4 +46,4 @@ Do not modify this tag.
 Items that can be used to unlock any path, in the 8 slots surrounding the center in the Detailed Crafter grid.
 
 #### crossroads:items/explode_on_hit
-The player will explode when taking damage if any item in this tag are in their inventory.
+The player will explode when taking damage if any item in this tag is in their inventory.

@@ -1,4 +1,4 @@
-Beam transmutation recipes are defined by JSON files, and can be added/changed/removed by data packs.
+Industrial Blast Furnace recipes are defined by JSON files, and can be added/changed/removed by data packs.
 
 Format (anything preceded by // is a comment that should not be in a real JSON):
 

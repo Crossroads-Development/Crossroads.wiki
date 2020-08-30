@@ -27,3 +27,23 @@ Blocks that block the gravity effects of Density Plates and Anti-Density Plates.
 #### crossroads:blocks/grow_blacklist
 Plants that Potential beams can not grow.
 
+#### crossroads:items/alchemy_unlock_key
+Items that can be used to unlock alchemy, in the center of the Detailed Crafter grid.
+
+#### crossroads:items/technomancy_unlock_key
+Items that can be used to unlock technomancy, in the center of the Detailed Crafter grid.
+
+#### crossroads:items/witchcraft_unlock_key
+Items that can be used to unlock witchcraft, in the center of the Detailed Crafter grid. Empty by default, adding items to this tag makes it possible to unlock witchcraft. Recipes can be added to witchcraft by data packs.
+
+#### crossroads:items/bobo_unlock_key
+Valid offerings for Bobo crafting.
+
+#### crossroads:items/empty
+Do not modify this tag.
+
+#### crossroads:items/path_unlock_filter
+Items that can be used to unlock any path, in the 8 slots surrounding the center in the Detailed Crafter grid.
+
+#### crossroads:items/explode_on_hit
+The player will explode when taking damage if any item in this tag are in their inventory.

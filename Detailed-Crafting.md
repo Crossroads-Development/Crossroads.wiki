@@ -5,5 +5,5 @@ The JSON specification is below. Anything preceded by // is a comment, and shoul
     {
         "type": "crossroads:detailed_crafter",
         "path": <string path id>//The path required to craft this recipe. Valid values are "alchemy", "technomancy", and "witchcraft".
-        //The rest is done as with a normal vanilla crafting table recipe. Shaped recipes only- shapeless recipes can not be specified. 
+        //The rest is done as with a normal vanilla crafting table recipe. Shaped recipes only- shapeless recipes can not be specified. (see https://minecraft.gamepedia.com/Recipe for more information)
     }

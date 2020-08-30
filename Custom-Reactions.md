@@ -2,7 +2,8 @@ All Alchemy reactions are defined by JSON recipes, and can be added, modified, o
 
 The following JSON format is used for Alchemy Recipes:
 Anything prefaced by // is a comment, and should not be in a real JSON
-	{
+	
+    {
 		"type": "crossroads:alchemy", //Tells Minecraft this is an alchemy recipe
 		"group": <group>, //Optional, same purpose as vanilla
 		"category": <normal/precise/destructive/elemental>, //Optional, defaults to "normal". Destructive recipes explode (with strength controlled by data), and precise recipes break the chamber if the inputs weren't perfectly balanced. Elemental recipes require specifying an alignment with "data", and will ignore reactants, occurring if the mix of phel., aeth., and adam. matches the alignment.

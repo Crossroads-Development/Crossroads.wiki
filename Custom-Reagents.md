@@ -1,3 +1,5 @@
+The following features were added to Crossroads in MC1.16.2. Before MC1.16.2, there is no way to add new reagents or change the properties of existing ones. 
+
 Alchemy reagents are defined by JSON, and can be added/changed by data packs. Default reagents can not be removed, but can have their properties completely changed, and can be made uncraftable.
 
 The JSON specification is below. Anything preceded by // is a comment, and should not be in an actual JSON.

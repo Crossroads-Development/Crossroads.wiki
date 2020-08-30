@@ -32,25 +32,25 @@ The JSON specification is below. Anything preceded by // is a comment, and shoul
 
 
 Effects:
-"none": Does nothing
-"acid": Normal acid
-"acid_gold": Stronger acid, can dissolve gold and bedrock
-"disinfect": Cures several debuffs, cures zombie villagers
-"drop_phil_stone": Drops a philosopher stone item if in solid phase
-"drop_prac_stone": Drops a practitioner stone item if in solid phase
-"electric": Shocks nearby entities
-"poison": Applies a large number of severe debuffs
-"salt": Kills plants
-"salt_alc": Kills plants, unless part of a flame cloud
-"terraform_desert": Terraforms to a desert biome
-"terraform_nether": Terraforms to a nether waste biome
-"terraform_ocean": Terraforms to a deep ocean biome
-"terraform_plains": Terraforms to a plains biome
-"terraform_snow": Terraforms to a snowy tundra biome
+* "none": Does nothing
+* "acid": Normal acid
+* "acid_gold": Stronger acid, can dissolve gold and bedrock
+* "disinfect": Cures several debuffs, cures zombie villagers
+* "drop_phil_stone": Drops a philosopher stone item if in solid phase
+* "drop_prac_stone": Drops a practitioner stone item if in solid phase
+* "electric": Shocks nearby entities
+* "poison": Applies a large number of severe debuffs
+* "salt": Kills plants
+* "salt_alc": Kills plants, unless part of a flame cloud
+* "terraform_desert": Terraforms to a desert biome
+* "terraform_nether": Terraforms to a nether waste biome
+* "terraform_ocean": Terraforms to a deep ocean biome
+* "terraform_plains": Terraforms to a plains biome
+* "terraform_snow": Terraforms to a snowy tundra biome
 
 Flame values:
-"none": Normal, not a flame reagent
-"small": Flame cloud, size dependent on quantity, limited to 8 block radius
-"large": Flame cloud, size dependent on quantity, limited to 64 block radius. Acts as "small" if ignis infernum is disabled in the config.
-"fixed_small": Flame cloud, size constant 8 block radius
-"fixed_large": Flame cloud, size constant 64 block radius. Acts as "fixed_small" if ignis infernum is disabled in the config.
+* "none": Normal, not a flame reagent
+* "small": Flame cloud, size dependent on quantity, limited to 8 block radius
+* "large": Flame cloud, size dependent on quantity, limited to 64 block radius. Acts as "small" if ignis infernum is disabled in the config.
+* "fixed_small": Flame cloud, size constant 8 block radius
+* "fixed_large": Flame cloud, size constant 64 block radius. Acts as "fixed_small" if ignis infernum is disabled in the config.

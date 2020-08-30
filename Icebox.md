@@ -4,6 +4,7 @@ The JSON specification is below. Anything preceded by // is a comment, and shoul
 
     {
         "type": "crossroads:cooling",
+        "active": <boolean>//Optional, default true. If false, disables this recipe
         "fuel": <item ingredient>,//Normal item ingredient specification, for fuel. 
         "cooling": <float>//Total cooling in degrees C
     }

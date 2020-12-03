@@ -47,3 +47,6 @@ Items that can be used to unlock any path, in the 8 slots surrounding the center
 
 #### crossroads:items/explode_on_hit
 The player will explode when taking damage if any item in this tag is in their inventory.
+
+#### crossroads:items/salt_reactor_coolant
+Can be used as the item fuel for the salt reactor.

@@ -12,6 +12,12 @@ Blocks that can be terraformed by alchemy, and are considered to be part of the 
 #### crossroads:blocks/alchemy_soil
 Blocks that can be terraformed by alchemy, and are considered to be part of the 'soil' material category. 
 
+#### crossroads:blocks/alchemy_wood
+Blocks that can be terraformed by alchemy, and are considered to be part of the 'wood' material category. 
+
+#### crossroads:blocks/alchemy_foliage
+Blocks that can be terraformed by alchemy, and are considered to be part of the 'foliage' material category. 
+
 #### crossroads:blocks/atmos_antenna
 Blocks that can be used as part of the antenna structure of the Atmospheric Attenuator.
 

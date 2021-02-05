@@ -49,6 +49,10 @@ Effects:
 * "terraform_ocean": Terraforms to a deep ocean biome
 * "terraform_plains": Terraforms to a plains biome
 * "terraform_snow": Terraforms to a snowy tundra biome
+* "terraform_mushroom": Terraforms to a mushroom island biome
+* "terraform_jungle": Terraforms to a jungle biome
+* "terraform_end": Terraforms to the end biome
+
 
 Flame values:
 * "none": Normal, not a flame reagent

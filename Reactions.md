@@ -13,7 +13,7 @@ Anything prefaced by // is a comment, and should not be in a real JSON
 		"catalyst": <string reagent ID or "NONE">, //Optional, defaults to "NONE". Sets a required catalyst to reagent ID if set to something other than NONE.
 		"charged": <true or false>, //Optional, defaults to false. If true, the reaction chamber needs to be charged
 		"data": <number/string alignment name>, //Optional, defaults to 0. Used by destructive type for controlling blast strength (see gunpowder for reference), expects a number. Elemental type reactions require this to be the string name of an alignment.
-		"active": <true of false>, //Optional, defaults to true. If false, this recipe will not be added! This is for making it easier to remove reactions through datapacks (to remove a reaction, override it with a version with active=false)
+		"active": <true or false>, //Optional, defaults to true. If false, this recipe will not be added! This is for making it easier to remove reactions through datapacks (to remove a reaction, override it with a version with active=false)
 		
 		//FOR ONE REAGENT
 		"reagents": {

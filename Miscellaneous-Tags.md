@@ -57,5 +57,5 @@ The player will explode when taking damage if any item in this tag is in their i
 #### crossroads:items/salt_reactor_coolant
 Can be used as the item fuel for the salt reactor.
 
-### crossroads:items/incubator_egg
+#### crossroads:items/incubator_egg
 Can be used as the egg ingredient for the incubator.

@@ -59,6 +59,3 @@ Can be used as the item fuel for the salt reactor.
 
 #### crossroads:items/incubator_egg
 Can be used as the egg ingredient for the incubator.
-
-#### crossroads:items/imprinting_mutator
-Can be used to add the imprinting trait to an embryo.

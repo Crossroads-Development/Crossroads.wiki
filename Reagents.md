@@ -52,6 +52,7 @@ Effects:
 * "terraform_mushroom": Terraforms to a mushroom island biome
 * "terraform_jungle": Terraforms to a jungle biome
 * "terraform_end": Terraforms to the end biome
+* "terraform_flower_forest": Terraforms to a flower forest biome
 
 
 Flame values:

@@ -13,6 +13,8 @@ The post-Crossroads 2.7.0 JSON specification is below. Anything preceded by // i
         "input": [
             {
                 "fluid": <string fluid ID>,//Registry name of the input fluid
+                //OR 
+                "tag": <string tag ID>,//Fluid path tag to match all fluids in the tag
             },
             //.... with as many accepted fluids as desired
         ],

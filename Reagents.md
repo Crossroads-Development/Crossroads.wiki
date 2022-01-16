@@ -6,7 +6,7 @@ The post-Crossroads 2.7.0 JSON specification is below. Anything preceded by // i
 
     {
         "type": "crossroads:reagents", //Tells Minecraft this is a reagent
-        group": <group>, //Optional, same purpose as vanilla
+        "group": <group>, //Optional, same purpose as vanilla
         "id": <string reagent id>, //ID of this reagent. Reagents with the same ID will overwrite. All lowercase, no spaces
         "melting": <number OR "never">, //Melting temperature in degrees C. Optional, defaults to below absolute zero. String "never" will prevent melting
         "boiling": <number OR "never">, //Boiling temperature in degrees C. Optional, defaults to below absolute zero. Must be higher than melting. String "never" will prevent boiling
@@ -48,7 +48,7 @@ The pre-Crossroads 2.7.0 JSON specification is below. Anything preceded by // is
 
     {
         "type": "crossroads:reagents", //Tells Minecraft this is a reagent
-        group": <group>, //Optional, same purpose as vanilla
+        "group": <group>, //Optional, same purpose as vanilla
         "id": <string reagent id>, //ID of this reagent. Reagents with the same ID will overwrite. All lowercase, no spaces
         "melting": <number OR "never">, //Melting temperature in degrees C. Optional, defaults to below absolute zero. String "never" will prevent melting
         "boiling": <number OR "never">, //Boiling temperature in degrees C. Optional, defaults to below absolute zero. Must be higher than melting. String "never" will prevent boiling

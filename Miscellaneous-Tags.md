@@ -62,3 +62,6 @@ Can be used as the egg ingredient for the incubator.
 
 #### crossroads:items/blast_furnace_carbon
 Can be used as a source of 'carbon' for the blast furnace. All items are worth 16 carbon points. 
+
+#### crossroads:entity_types/salt_vulnerable
+Will take damage from touching salt. 

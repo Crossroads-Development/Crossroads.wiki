@@ -10,7 +10,7 @@ Format (anything preceded by // is a comment that should not be in a real JSON):
             "amount": <integer>//Quantity of fluid consumed per batch, in mb
         },
         "output_fluid": {
-            "fluid": "crossroads:distilled_water",//Registry name of output fluid
+            "fluid": <string fluid ID>,//Registry name of output fluid
             "amount": <integer>//Quantity of fluid produced per batch, in mb
         },
         //ONE OF THE FOLLOWING

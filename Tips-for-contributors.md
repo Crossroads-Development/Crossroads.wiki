@@ -7,7 +7,7 @@ If you're fluent in a language other than English, you can contribute translatio
 5. When you're finished writing translations, make a PR to add your language file into the lang folder, or post the lang file on the Crossroads Discord and a maintainer can take care of the PR for you. Please let us know if you want your name added to the mod credits. 
 
 ### Contributing textures/sounds/etc
-If you're only interested in contributing improved textures/sounds/etc (also called 'assets'), and aren't interested in committing code, you can either make a PR as normal, or choose to your new assets in the Crossroads Discord and one of the maintainers can manage PR-ing them for you. Please let us know if you want your name added to the mod credits. 
+If you're only interested in contributing improved textures/sounds/etc (also called 'assets'), and aren't interested in committing code, you can either make a PR as normal, or post your new assets in the Crossroads Discord and one of the maintainers can manage PR-ing them for you. Please let us know if you want your name added to the mod credits. 
 
 ### Checklist for PRs
 Recommended checklist for new PRs to make sure it's more likely to work and be accepted:

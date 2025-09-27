@@ -65,3 +65,12 @@ Can be used as a source of 'carbon' for the blast furnace. All items are worth 1
 
 #### crossroads:entity_types/salt_vulnerable
 Will take damage from touching salt. 
+
+#### crossroads:entity_types/ghost
+Increases the number of soil shards dropped by this entity when using the potion effect.
+#### crossroads:entity_types/humanoid
+Increases the number of soil shards dropped by this entity when using the potion effect.
+#### crossroads:entity_types/soul_drop_blacklist
+Entity will be unable to drop souls, even when using the potion effect. Takes priority over the ghost and humanoid tag.
+
+

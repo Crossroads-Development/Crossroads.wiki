@@ -48,7 +48,7 @@ Valid offerings for Bobo crafting.
 #### crossroads:items/empty
 Do not modify this tag.
 
-#### crossroads:items/path_unlock_filter
+#### crossroads:items/path_unlock_filter (removed in MC1.21.1)
 Items that can be used to unlock any path, in the 8 slots surrounding the center in the Detailed Crafter grid.
 
 #### crossroads:items/explode_on_hit
